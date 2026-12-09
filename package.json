@@ -1,0 +1,23 @@
+{
+  "name": "brijdarshan-portal",
+  "version": "1.0.0",
+  "description": "BrijDarshan — Local Tourism, Smart Day Planner & Braj Guide Marketplace (Super 300 Project 44)",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js",
+    "test:api": "node --test server/api.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "pg": "^8.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
